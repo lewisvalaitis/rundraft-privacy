@@ -43,6 +43,18 @@ the app doesn't store or send recordings anywhere else.
 When you describe a workout, the text of your description (typed or dictated) is processed **on your device** by
 Apple's on-device Foundation Models. It isn't sent to us or any third party.
 
+## Buying Pro
+
+Purchases are handled by Apple. We never see your name, card or Apple Account. The app keeps
+a count of the workouts you've saved each month in your iPhone's Keychain, to work out how many free ones
+are left. The count isn't sent to us, and may stay on the device if you delete the app.
+
+## App settings
+
+The app downloads a small file from our website, hosted by GitHub, that says how many free workouts are
+included. Nothing about you is in the request, but as with any website GitHub can see
+the IP address it came from ([GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)).
+
 ## Analytics, advertising and tracking
 
 The app contains no analytics, advertising or tracking SDKs, and does not track you across
