@@ -1,12 +1,12 @@
 ---
-title: WorkoutBuilder Privacy Policy
+title: RunDraft Privacy Policy
 ---
 
-# WorkoutBuilder Privacy Policy
+# RunDraft Privacy Policy
 
 _Last updated: 29 December 2026_
 
-WorkoutBuilder ("the app") is built by PricklyPear. This policy explains what data
+RunDraft ("the app") is built by PricklyPear. This policy explains what data
 the app uses and where it goes. In short: **your workouts, notes and Health
 data stay on your device, and nothing is sent to us. Two features use Apple's services:
 dictation (your voice) and weather (where and when a run started).**
@@ -23,7 +23,7 @@ show your run history, splits and run statistics on your device.
 - Health data is not stored in iCloud by the app.
 
 You can change or revoke access at any time in **Settings → Privacy & Security → Health →
-WorkoutBuilder**.
+RunDraft**.
 
 ## Workouts, notes and names you create
 
