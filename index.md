@@ -7,15 +7,14 @@ title: RunDraft Privacy Policy
 _Last updated: 29 December 2026_
 
 RunDraft ("the app") is built by PricklyPear. This policy explains what data
-the app uses and where it goes. In short: **your workouts, notes and Health
-data stay on your device, and nothing is sent to us. Two features use Apple's services:
-dictation (your voice) and weather (where and when a run started).**
+the app uses and where it goes. In short: **your workouts and Health data
+stay on your device, and nothing is sent to us. Dictation uses Apple's speech recognition.**
 
 ## Health data
 
 With your permission, the app **reads** running workouts from Apple Health: routes,
-distance, heart rate, active energy, step count and stride length. It uses this only to
-show your run history, splits and run statistics on your device.
+distance, time, heart rate, elevation and step count. It uses this only to show your past
+runs on the calendar and match them to the workouts you planned.
 
 - The app does **not** write to Apple Health.
 - Health data is never uploaded to us, sold, shared with third parties, or used for
@@ -25,23 +24,17 @@ show your run history, splits and run statistics on your device.
 You can change or revoke access at any time in **Settings → Privacy & Security → Health →
 RunDraft**.
 
-## Workouts, notes and names you create
+## Workouts you create
 
-Workouts you build, and names or notes you add to runs, are stored locally on your device
-by the app. They are removed when you delete the app.
+Workouts you build, the days you plan them for, and which past run each one became are stored
+on your device. They are included in your iPhone's backups if you have those turned on, and
+removed from the device when you delete the app.
 
 Workouts you choose to send to your Apple Watch are delivered by Apple's WorkoutKit.
 
-## Weather
-
-To show the temperature during a past run, the app sends that run's **start location and
-time** to Apple's WeatherKit service. Apple handles this request under
-[Apple's Privacy Policy](https://www.apple.com/legal/privacy/). We never receive it.
-Weather data is provided by Apple Weather ([data sources](https://weatherkit.apple.com/legal-attribution.html)).
-
 ## Voice dictation
 
-If you describe a workout by voice or dictate run notes, the app uses the microphone and Apple's speech recognition to
+If you describe a workout by voice, the app uses the microphone and Apple's speech recognition to
 turn your voice into text. Audio may be processed by Apple under Apple's Privacy Policy;
 the app doesn't store or send recordings anywhere else.
 
