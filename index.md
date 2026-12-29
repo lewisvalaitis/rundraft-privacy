@@ -7,8 +7,9 @@ title: WorkoutBuilder Privacy Policy
 _Last updated: 29 December 2026_
 
 WorkoutBuilder ("the app") is built by PricklyPear. This policy explains what data
-the app uses and where it goes. In short: **your data stays on your device. We don't run
-servers, we don't have accounts, and we collect nothing.**
+the app uses and where it goes. In short: **your workouts, notes and Health
+data stay on your device, and nothing is sent to us. Two features use Apple's services:
+dictation (your voice) and weather (where and when a run started).**
 
 ## Health data
 
@@ -36,7 +37,7 @@ Workouts you choose to send to your Apple Watch are delivered by Apple's Workout
 To show the temperature during a past run, the app sends that run's **start location and
 time** to Apple's WeatherKit service. Apple handles this request under
 [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). We never receive it.
-Weather data is provided by  Weather ([data sources](https://weatherkit.apple.com/legal-attribution.html)).
+Weather data is provided by Apple Weather ([data sources](https://weatherkit.apple.com/legal-attribution.html)).
 
 ## Voice dictation
 
