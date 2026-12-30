@@ -4,7 +4,7 @@ title: RunDraft Privacy Policy
 
 # RunDraft Privacy Policy
 
-_Last updated: 29 December 2026_
+_Last updated: 30 December 2026_
 
 RunDraft ("the app") is built by PricklyPear. This policy explains what data
 the app uses and where it goes. In short: **your workouts and Health data
@@ -13,8 +13,9 @@ stay on your device, and nothing is sent to us. Dictation uses Apple's speech re
 ## Health data
 
 With your permission, the app **reads** running workouts from Apple Health: routes,
-distance, time, heart rate, elevation and step count. It uses this only to show your past
-runs on the calendar and match them to the workouts you planned.
+distance, time, speed, heart rate, elevation and step count. It uses this only to show your past
+runs on the calendar, match them to the workouts you planned and show how each step of a
+workout went.
 
 - The app does **not** write to Apple Health.
 - Health data is never uploaded to us, sold, shared with third parties, or used for
